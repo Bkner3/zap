@@ -7,13 +7,15 @@ from src.core.config import config_zap
 from src.core.install import install
 from src.core.remove import remove
 from src.core.list import list_packages
+from src.core.update import update
+from src.db.database import reset_db
 
 from src.cli.ui import show_on_start, show_help
 
 
 def read_args():
     if len(argv) < 2:
-        print("Use: zap <command> <package>")
+        print("\nUse: zap <command> <package>")
         exit()
 
     parser = argparse.ArgumentParser(description="Zap package manager")
@@ -45,11 +47,12 @@ def start(current_dir):
         "list": list_packages,
         "help": show_help,
         "config": lambda: config_zap(packages[0]),
-        "update": lambda: print("Update not implemented yet"),
+        "update": lambda: update(),
+        "reset-db": lambda: reset_db(),
     }
 
     if command not in commands:
-        print("Use: zap help")
+        print("\nUse: zap help")
         return
 
     show_on_start()
