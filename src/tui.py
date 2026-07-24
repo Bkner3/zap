@@ -37,7 +37,3 @@ def tui():
                 case 2:
                     print("Bye ;)")
                     exit()
-                
-            
-
-tui()
