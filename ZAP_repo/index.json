@@ -1,0 +1,8 @@
+{
+    "repo": "ZAP",
+    "author": "Bernardo",
+    "updated": "2026-07-24",
+    "base_url": "http://bkner3.github.io/zap",
+    "packages": [],
+    "_comment": "THIS REPOSITORY WAS CREATED WITH ZAP'S REPO_TOOLS"
+}
