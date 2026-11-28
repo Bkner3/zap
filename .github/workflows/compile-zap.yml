@@ -1,0 +1,23 @@
+name: Compile zap for windows
+
+on:
+    push:
+        branches:
+            - bugfix/core-bugs
+            - dev
+
+jobs:
+    compile-windows:
+        runs-on: windows-latest
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v4
+
+
+    compile-linux:
+        runs-on: ubuntu-22.04
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v3
+
+            
