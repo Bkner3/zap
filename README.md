@@ -55,7 +55,7 @@ No external dependencies required! The installer downloads the pre-compiled `zap
 
 If you run ZAP directly from source:
 
-* Python 3.10 or later
+* Python 3.15 or later
 * pip
 
 Required Python packages:

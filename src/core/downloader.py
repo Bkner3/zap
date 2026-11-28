@@ -3,18 +3,18 @@ from shutil import move
 from pathlib import Path
 
 import os
-from sys import exit as sys_exit
+lazy  from sys import exit as sys_exit
 import requests
 
 from tqdm import tqdm
 from colorama import Fore, Style
 
-from src.zap_path import PathManager
-from src.utils.json_utils import read_json
-from src.utils.zip_utils import extract_zip
-from src.core.search import search_repo_packages
-from src.utils.write_logs import log_info, log_debug, log_error, log_warning
-from src.utils.hash import calculate_hash
+lazy from src.zap_path import PathManager
+lazy from src.utils.json_utils import read_json
+lazy from src.utils.zip_utils import extract_zip
+lazy from src.core.search import search_repo_packages
+lazy from src.utils.write_logs import log_info, log_debug, log_error, log_warning
+lazy from src.utils.hash import calculate_hash
 
 CHUNK_SIZE = 4096
 
