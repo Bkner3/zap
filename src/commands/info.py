@@ -10,15 +10,12 @@ def info(packages):
     for package in packages:
         name, version = separate_name_from_version(package)
 
-        result = get_package(
-            name,
-            version if version is not False else None
-        )
+        result = get_package(name,version if version is not False else None)
 
         if result is None:
             print(f"Package '{name}' not found!")
             continue
 
-        name, version, author, description, dependencies, json_data = result[0]
+        name, version, author, description, dependencies, json_data = result
 
         print(f"Name: {name} | Version: {version} | Author: {author} | Description: {description} | Dependencies: {dependencies}")

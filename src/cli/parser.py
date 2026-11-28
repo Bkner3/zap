@@ -1,18 +1,18 @@
 import argparse
 from sys import argv, exit as sys_exit
 
-from src.core.s_repo import add_repo, remove_repo
-from src.core.downloader import download_to
-from src.commands.config import config_zap
-from src.core.install import install
-from src.core.remove import remove
-from src.commands.list import list_packages
-from src.db.database import reset_db
-from src.core.update import update, upgrade
-from src.utils.write_logs import log_info, log_error
-from src.commands.info import info
+lazy from src.core.s_repo import add_repo, remove_repo
+lazy from src.core.downloader import download_to
+lazy from src.commands.config import config_zap
+lazy from src.core.install import install
+lazy from src.core.remove import remove
+lazy from src.commands.list import list_packages
+lazy from src.db.database import reset_db
+lazy from src.core.update import update, upgrade
+lazy from src.utils.write_logs import log_info, log_error
+lazy  from src.commands.info import info
 
-from src.cli.ui import show_on_start, show_help
+lazy from src.cli.ui import show_on_start, show_help
 
 def read_args():
     log_info("Reading command line arguments.")

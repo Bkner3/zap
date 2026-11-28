@@ -124,7 +124,7 @@ echo "Compiling ZAP..."
 
 ".venv/bin/pyinstaller" \
     --onefile \
-    --icon="assets/zap_icon.png" \
+    --icon="assets/zap_icon.ico" \
     "zap.py"
 
 echo "Installing ZAP..."

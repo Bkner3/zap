@@ -20,6 +20,7 @@ class PathManager:
             "data": join(user_root, "data"),
             "sl": join(user_root, "sl"),
             "cache": join(user_root, "cache"),
+            "repo_cache": join(user_root, "cache", "repositories"),
             
             # FILES (user)
             "config_file": join(user_root, "data", "config.json"),
