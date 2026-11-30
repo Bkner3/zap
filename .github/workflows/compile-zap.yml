@@ -1,4 +1,4 @@
-name: Compile zap for windows and linux
+name: Compile Zap
 
 on:
     push:
