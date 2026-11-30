@@ -11,7 +11,7 @@ jobs:
         runs-on: windows-latest
         steps:
             - name: Checkout code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
 
             - name: Set up python
               uses: actions/setup-python@v5
@@ -29,7 +29,7 @@ jobs:
                 .venv\Scripts\pyinstaller.exe --onefile --icon="assets/zap_icon.ico" "zap.py"
 
             - name: Upload compiled executable
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v5
               with:
                   name: zap-windows
                   path: dist/zap.exe
@@ -39,7 +39,7 @@ jobs:
         runs-on: ubuntu-22.04
         steps:
             - name: Checkout code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
 
             - name: Set up python
               uses: actions/setup-python@v5
@@ -64,7 +64,7 @@ jobs:
                   chmod +x dist/zap
 
             - name: Upload compiled executable
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v5
               with:
                   name: zap-linux
                   path: dist/zap
