@@ -13,11 +13,41 @@ jobs:
             - name: Checkout code
               uses: actions/checkout@v4
 
+            - name: Set up python
+              uses: actions/setup-python@v5
+              with:
+                  python-version: '3.15'
 
     compile-linux:
-        runs-on: ubuntu-22.04
+
+        runs-on: ubuntu-20.04
         steps:
             - name: Checkout code
-              uses: actions/checkout@v3
+              uses: actions/checkout@v4
 
+            - name: Set up python
+              uses: actions/setup-python@v5
+              with:
+                  python-version: '3.15'
+
+            - name: Install dependencies
+              run: |
+                  sudo apt-get update
+                  sudo apt-get install python3 python3-pip python3-venv make
             
+            - name: Compiles zap
+              run: |
+                  python3 -m venv ".venv"
+                  ".venv/bin/python" -m pip install --upgrade pip
+                  ".venv/bin/python" -m pip install -r requirements.txt
+                  ".venv/bin/python" -m pip install pyinstaller
+
+                  ".venv/bin/pyinstaller" --onefile --icon="assets/zap_icon.ico" "zap.py"
+                  
+                  sudo chmod +x "dist/zap"
+            
+            - name: Upload compiled executable
+              uses: actions/upload-artifact@v4
+              with:
+                  name: zap-linux
+                  path: dist/zap
