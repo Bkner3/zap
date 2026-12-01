@@ -120,7 +120,7 @@ outro Pull Request:
 
 ### P1 --- Segurança e integridade
 
--   [ ] **`src/utils/zip_utils.py`:** validar os caminhos de todos os
+-   [x] **`src/utils/zip_utils.py`:** validar os caminhos de todos os
     membros do ZIP antes de extrair. Impedir que um arquivo escreva fora
     da pasta de destino (path traversal).
 -   [ ] **`src/utils/zip_utils.py`:** definir limites para número de
